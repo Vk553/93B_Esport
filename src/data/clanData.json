@@ -7,127 +7,148 @@
     "description": "93B - The Hard One. Born from the fires of competition, forged in tactical excellence. We are an elite eSports clan dedicated to dominating the Garena Delta Force battlefield through superior strategy, teamwork, and unwavering determination. Our philosophy is simple: adapt, overcome, and conquer. Every member is a specialist, every match is a mission, and victory is our only option."
   },
   "stats": {
-    "totalScrims": 159,
-    "wins": 151,
-    "losses": 3,
+    "totalScrims": 200,
+    "wins": 190,
+    "losses": 5,
     "draws": 5
   },
   "managementWarfare": {
-    "igl": { "name": "ZNX / VADER", "visible": 1 },
-    "owner": { "name": "BENZ", "visible": 1 },
-    "coOwner": { "name": "SAW", "visible": 1 },
-    "leader": { "name": "ZNX", "visible": 1 },
-    "coLeader": { "name": "DMAR / VADER / KROV / PlanSix", "visible": 1 }
+    "igl": {
+      "name": "ZNX",
+      "visible": 1
+    },
+    "owner": {
+      "name": "ZNX",
+      "visible": 1
+    },
+    "coOwner": {
+      "name": "SAW",
+      "visible": 1
+    },
+    "leader": {
+      "name": "Mello",
+      "visible": 1
+    },
+    "coLeader": {
+      "name": "Salar / DMAR",
+      "visible": 1
+    }
   },
   "managementOperation": {
-    "igl": { "name": "3", "visible": 0 },
-    "owner": { "name": "ASH", "visible": 1 },
-    "coOwner": { "name": "KROV", "visible": 0 },
-    "leader": { "name": "MST", "visible": 1 },
-    "coLeader": { "name": "3", "visible": 1 }
+    "owner": {
+      "name": "3",
+      "visible": 1
+    },
+    "leader": {
+      "name": "MST",
+      "visible": 1
+    }
   },
   "roster": {
-    "attacker": ["ASH",
-"NSF",
-"3",
-"ملك",
-"ZNX",
-"rrdn",
-"Katana",
-"Light",
-"warrior",
-"Abader",
-"9000FPS",
-"Reflex",
-"Luxury",
-"XD",
-"3D",
-"MD",
-"TD",
-"Panda",
-"Magic",
-"Umar",
-"Marshall",
-"Horrible",
-"Harvest",
-"OYAGI",
-"Twelve",
-"TITAN"],
-    "engineering": ["MST",
-"SAW",
-"Haider",
-"56",
-"بتار",
-"Text",
-"Sanke",
-"Security",
-"KROV",
-"Enteri",
-"Thegreat",
-"Plansix",
-"Planone",
-"PlanTow",
-"Planthree",
-"Planzero",
-"Vader",
-"Major",
-"BAREOOM",
-"Reddawn",
-"FLOW",
-"Benz",
-"Ghaith",
-"Salar",
-"Pwepwe",
-"BARON"],
-    "sniper": ["VBN",
-"ZNX",
-"Nixy",
-"HERO",
-"One more",
-"Senator",
-"ND",
-"دم"],
-    "medical": ["DMAR",
-"SAW",
-"56",
-"VATN",
-"Mustafa",
-"Saint",
-"EMIR",
-"Ali",
-"TOJI",
-"Jack",
-"Yakuza",
-"Luffy",
-"Zsweet",
-"RioO",
-"Bajalbast"]
+    "attacker": [
+      "ZNX",
+      "UMAR",
+      "Harvest",
+      "Albo",
+      "RKD",
+      "Simple",
+      "Light",
+      "Panda",
+      "Marshall",
+      "Swolder",
+      "Vamos",
+      "warrior",
+      "9000FPS",
+      "Luxury",
+      "Cheburek",
+      "Mor1leC",
+      "NSF",
+      "OYAGI",
+      "SIZ",
+      "TD",
+      "VBN",
+      "VEZ",
+      "Zhou",
+      "3",
+      "AbuSaltan",
+      "Dexter",
+      "Dady"
+    ],
+    "engineering": [
+      "SAW",
+      "Vngce",
+      "313",
+      "Terry",
+      "Artorias",
+      "Cybar",
+      "PlanSERA",
+      "AKI",
+      "Salar",
+      "donTareq",
+      "Hazara",
+      "JENDREAL",
+      "JPMORGAN",
+      "Marsus",
+      "NimaZix",
+      "Ramzz",
+      "Security",
+      "TARFI",
+      "Text",
+      "ZAW",
+      "Zuhair",
+      "Zeus",
+      "JUDGE",
+      "Entity",
+      "Alucard",
+      "QABEL"
+    ],
+    "sniper": [],
+    "medical": [
+      "Mercy",
+      "X",
+      "KURMAY",
+      "Marven",
+      "Dmar",
+      "Blueberry",
+      "IVAR",
+      "Ali",
+      "Lara",
+      "IceDesh",
+      "Prof",
+      "Saleh",
+      "TOJI",
+      "لوفي",
+      "WD",
+      "Yakuza"
+    ]
   },
   "operationRoster": {
     "icon": "/roles/operation.png",
     "label": "OPERATIVES",
-    "members": ["Ash",
-"Mst",
-"3",
-"Devil",
-"MD",
-"دم",
-"Ali",
-"Ghaith",
-"RioO",
-"Panda",
-"Aboali",
-"Enzo",
-"Ostan",
-"PlanTow",
-"TITAN",
-"Vatn",
-"prince"]
+    "members": []
   },
   "recentScrims": [
-    { "opponent": "DOT", "score": "2-0", "result": "win", "date": "4/7/2026", "image": "/scrims/scrim1.webp" },
-    { "opponent": "Assault Panther", "score": "2-0", "result": "win", "date": "6/7/2026", "image": "/scrims/scrim2.webp" },
-    { "opponent": "REFLEX Esport", "score": "2-0", "result": "win", "date": "18/7/2026", "image": "/scrims/scrim3.webp" }
+    {
+      "opponent": "DOT",
+      "score": "2-0",
+      "result": "win",
+      "date": "4/7/2026",
+      "image": "/scrims/scrim1.webp"
+    },
+    {
+      "opponent": "Assault Panther",
+      "score": "2-0",
+      "result": "win",
+      "date": "6/7/2026",
+      "image": "/scrims/scrim2.webp"
+    },
+    {
+      "opponent": "REFLEX Esport",
+      "score": "2-0",
+      "result": "win",
+      "date": "18/7/2026",
+      "image": "/scrims/scrim3.webp"
+    }
   ],
   "achievements": [
     {
@@ -164,8 +185,35 @@
       "placement": "TOP #1",
       "date": "Season 9",
       "description": "Claimed 1st place in the SIR TDM Championship during Season 9."
+    },
+    {
+      "title": "Global Championship TDM",
+      "event": "Global Championship TDM",
+      "placement": "TOP #1",
+      "date": "2026/9/5",
+      "description": "Achieved 1st place in the Global Championship TDM on September 5, 2026. 93B-67."
+    },
+    {
+      "title": "Vehicle Championship MENA",
+      "event": "Vehicle Championship MENA",
+      "placement": "TOP #1",
+      "date": "2026/9/16",
+      "description": "Achieved 1st place in the Vehicle Championship MENA on September 16, 2026."
+    },
+    {
+      "title": "ULTIMATE ULTRA SOLO TDM Championship",
+      "event": "ULTIMATE ULTRA SOLO TDM Championship",
+      "placement": "TOP #1",
+      "date": "2026/9/26",
+      "description": "Achieved 1st place in the ULTIMATE ULTRA SOLO TDM Championship on September 26, 2026."
+    },
+    {
+      "title": "TDM Championship",
+      "event": "SIR",
+      "placement": "TOP #1",
+      "date": "2026/9/30",
+      "description": "Achieved 1st place in the SIR TDM Championship on September 30, 2026."
     }
-
   ],
   "socialsWarfare": {
     "telegram": "https://t.me/saw7x",
