@@ -102,7 +102,6 @@
       "Alucard",
       "QABEL"
     ],
-    "sniper": [],
     "medical": [
       "Mercy",
       "X",
@@ -120,6 +119,22 @@
       "لوفي",
       "WD",
       "Yakuza"
+    ],
+    "recon": [
+      "Mello",
+      "XD",
+      "MD",
+      "OneMore",
+      "BUCZ",
+      "GIN",
+      "x9inty",
+      "Baghdadi",
+      "DVP",
+      "Katana",
+      "Victor",
+      "Rooster",
+      "CarJack",
+      "Baljbast"
     ]
   },
   "operationRoster": {
