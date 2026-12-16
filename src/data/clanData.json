@@ -106,7 +106,7 @@
       "Mercy",
       "X",
       "KURMAY",
-      "Marven",
+      "MARVIN",
       "Dmar",
       "Blueberry",
       "IVAR",
@@ -128,7 +128,6 @@
       "BUCZ",
       "GIN",
       "x9inty",
-      "Baghdadi",
       "DVP",
       "Katana",
       "Victor",
@@ -147,21 +146,21 @@
       "opponent": "RKG",
       "score": "2-0",
       "result": "win",
-      "date": "4/7/2026",
+      "date": "30/11/2026",
       "image": "/scrims/scrim1.webp"
     },
     {
       "opponent": "KEO",
       "score": "2-0",
       "result": "win",
-      "date": "6/7/2026",
+      "date": "23/11/2026",
       "image": "/scrims/scrim2.webp"
     },
     {
       "opponent": "MK",
       "score": "2-0",
       "result": "win",
-      "date": "18/7/2026",
+      "date": "27/11/2026",
       "image": "/scrims/scrim3.webp"
     }
   ],
@@ -199,35 +198,35 @@
       "event": "SIR",
       "placement": "TOP #1",
       "date": "Season 9",
-      "description": "Claimed 1st place in the SIR TDM Championship during Season 9."
+      "description": "Claimed 1st place in the SIR TDM Championship"
     },
     {
       "title": "Global Championship TDM",
       "event": "Global Championship TDM",
       "placement": "TOP #1",
-      "date": "2026/9/5",
-      "description": "Achieved 1st place in the Global Championship TDM on September 5, 2026. 93B-67."
+      "date": "Season 11",
+      "description": "Achieved 1st place in the Global Championship TDM"
     },
     {
       "title": "Vehicle Championship MENA",
       "event": "Vehicle Championship MENA",
       "placement": "TOP #1",
-      "date": "2026/9/16",
-      "description": "Achieved 1st place in the Vehicle Championship MENA on September 16, 2026."
+      "date": "Season 11",
+      "description": "Achieved 1st place in the Vehicle Championship MENA"
     },
     {
       "title": "ULTIMATE ULTRA SOLO TDM Championship",
       "event": "ULTIMATE ULTRA SOLO TDM Championship",
       "placement": "TOP #1",
-      "date": "2026/9/26",
-      "description": "Achieved 1st place in the ULTIMATE ULTRA SOLO TDM Championship on September 26, 2026."
+      "date": "Season 11",
+      "description": "Achieved 1st place in the ULTIMATE ULTRA SOLO TDM Championship"
     },
     {
       "title": "TDM Championship",
       "event": "SIR",
       "placement": "TOP #1",
-      "date": "2026/9/30",
-      "description": "Achieved 1st place in the SIR TDM Championship on September 30, 2026."
+      "date": "Season 11",
+      "description": "Achieved 1st place in the SIR TDM Championship"
     }
   ],
   "socialsWarfare": {
